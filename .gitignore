@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+downloads/
+.pytest_cache/
+.idea/
+candidates.jsonl
+classified.jsonl
+download-status.jsonl

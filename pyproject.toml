@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-history-music-downloader"
+version = "0.1.0"
+description = "Extract music entries from Google Takeout YouTube history and download audio with yt-dlp."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+youtube-history-music = "youtube_history_music_downloader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
